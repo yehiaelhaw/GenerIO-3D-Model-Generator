@@ -1,0 +1,13 @@
+# Frontend
+streamlit
+streamlit-drawable-canvas==0.8.0
+
+# Backend
+fastapi
+uvicorn
+
+# Core dependencies
+numpy
+requests
+pillow
+opencv-python
